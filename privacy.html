@@ -23,10 +23,10 @@
 <body>
 <main>
 <h1>냥수제비 개인정보 처리방침</h1>
-<!-- 계정 연동 · 클라우드 저장 개정판(docs/account.md). 시행일 = 앱 ACCOUNT_FROM(src/core/cloud.ts)과 같은 날 · 이전 방침 = privacy-20261226.html · 12-28 개정 = 접속 나라 · 저절로 지우는 기간 · 12-23 개정 = 아이폰 Apple 계정 · 12-24 개정 = App Store 결제 · 12-25 개정 = 이용 기록(시행일 = src/evRule.ts EV_FROM · 보관 = EV_KEEP_DAYS. tests/events.test.ts 가 맞는지 본다) · 12-26 개정 = 미국 나이대(docs/age-signal.md) · 랭킹 대표돌과 돌 꾸미기 · 12-27 개정 = 바꾸기 전 이름(db/account-2026-12-27.sql) -->
-<p class="dim">앱: 냥수제비 (com.zaballgam.nyangsujebi) · 운영: 감자볼 스튜디오 · 시행일: 2026년 12월 27일(접속 나라 · 랭킹 정보 자동 삭제 기간은 12월 28일)</p>
+<!-- 계정 연동 · 클라우드 저장 개정판(docs/account.md). 시행일 = 앱 ACCOUNT_FROM(src/core/cloud.ts)과 같은 날 · 이전 방침 = privacy-20261227.html · 12-28 개정 = 접속 나라 · 저절로 지우는 기간 · 12-23 개정 = 아이폰 Apple 계정 · 12-24 개정 = App Store 결제 · 12-25 개정 = 이용 기록(시행일 = src/evRule.ts EV_FROM · 보관 = EV_KEEP_DAYS. tests/events.test.ts 가 맞는지 본다) · 12-26 개정 = 미국 나이대(docs/age-signal.md) · 랭킹 대표돌과 돌 꾸미기 · 12-27 개정 = 바꾸기 전 이름(db/account-2026-12-27.sql) · 12-28 개정 = 아이폰 광고(앱 1.0.4) -->
+<p class="dim">앱: 냥수제비 (com.zaballgam.nyangsujebi) · 운영: 감자볼 스튜디오 · 시행일: 2026년 12월 28일</p>
 <p class="dim"><a href="privacy-en.html">English</a> · <a href="privacy-ja.html">日本語</a></p>
-<p class="dim">바뀐 점(2026년 12월 27일 시행): 계정을 연결한 이용자가 이름을 바꾸면 바꾸기 전 이름도 저장한다는 내용(1항 · 6항)을 더했습니다. 나라별 순위에 쓰는 접속 나라(1항)와 오래된 랭킹 정보를 저절로 지우는 기간(6항)은 앞서 알린 대로 2026년 12월 28일부터 적용합니다. 이전 방침: <a href="privacy-20261226.html">2026년 12월 26일 시행본</a></p>
+<p class="dim">바뀐 점(2026년 12월 28일 시행): 아이폰 앱에서도 이용자가 고른 보상형 광고를 보여 주게 되어, 광고를 보여 줄 때 Google로 보내는 정보(2항 · 5항)에 본 광고의 정보와 아이폰의 기기 식별자를 더했습니다. 나라별 순위에 쓰는 접속 나라(1항)와 오래된 랭킹 정보를 저절로 지우는 기간(6항)도 앞서 알린 대로 이날부터 적용합니다. 이전 방침: <a href="privacy-20261227.html">2026년 12월 27일 시행본</a></p>
 
 <p>감자볼 스튜디오(이하 「개발자」)는 모바일 게임 「냥수제비」(이하 「앱」)를 만들고 운영합니다. 이 방침은 앱을 쓰는 동안 어떤 정보가 어디로 가는지 알려 드립니다.</p>
 
@@ -75,10 +75,11 @@
   <li>IP 주소 (대략적인 위치 추정에 쓰일 수 있음)</li>
   <li>앱 안 상호작용 (앱 실행, 누름, 영상 시청)</li>
   <li>진단 정보 (앱과 SDK의 성능)</li>
-  <li>기기 식별자 (앱 세트 ID)</li>
+  <li>본 광고의 정보</li>
+  <li>기기 식별자 (안드로이드는 앱 세트 ID, 아이폰은 같은 개발자의 앱에서만 쓰는 식별자)</li>
 </ul>
 <p>쓰임새는 광고 제공, 광고 성과 측정, 부정 사용 방지입니다. 전송 중에는 암호화됩니다.</p>
-<p>앱은 Android 광고 ID를 쓰지 않습니다. 모든 이용자에게 아동 기준 광고 설정(아동 대상 처리, 맞춤형 광고 없음, 전체 이용가 광고)을 적용합니다.</p>
+<p>앱은 Android 광고 ID와 아이폰의 광고 식별자(IDFA)를 쓰지 않고, 아이폰에서 추적 허용을 묻지 않습니다. 모든 이용자에게 아동 기준 광고 설정(아동 대상 처리, 맞춤형 광고 없음, 전체 이용가 광고)을 적용합니다.</p>
 <p>Google이 이 정보를 쓰는 방식: <a href="https://policies.google.com/technologies/partner-sites">Google 파트너 앱 정보 사용 안내</a> · <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a></p>
 
 <h2>3. 결제 (Google Play · App Store)</h2>
@@ -95,7 +96,7 @@
 <div class="wrap">
 <table>
   <tr><th>이전받는 자</th><th>나라</th><th>항목</th><th>목적</th><th>시기 · 방법</th><th>보유 기간</th></tr>
-  <tr><td>Google LLC<br><a href="https://policies.google.com/privacy">연락 · 방침</a></td><td>미국</td><td>IP 주소, 앱 안 상호작용, 진단 정보, 앱 세트 ID</td><td>광고 제공 · 측정 · 부정 사용 방지</td><td>광고를 불러올 때 네트워크로 전송</td><td>Google 방침에 따름</td></tr>
+  <tr><td>Google LLC<br><a href="https://policies.google.com/privacy">연락 · 방침</a></td><td>미국</td><td>IP 주소, 앱 안 상호작용, 진단 정보, 본 광고의 정보, 기기 식별자(2항)</td><td>광고 제공 · 측정 · 부정 사용 방지</td><td>광고를 불러올 때 네트워크로 전송</td><td>Google 방침에 따름</td></tr>
   <tr><td>Vercel Inc.<br><a href="https://vercel.com/legal/privacy-policy">연락 · 방침</a></td><td>미국</td><td>IP 주소 등 접속 기록</td><td>앱 업데이트 파일 전송 · 앱을 켠 기기 수 세기</td><td>앱을 켤 때 네트워크로 전송</td><td>Vercel 방침에 따름</td></tr>
   <tr><td>Vercel Inc.<br><a href="https://vercel.com/legal/privacy-policy">연락 · 방침</a></td><td>미국 회사 · 서버는 대한민국(서울)</td><td>1항의 랭킹 · 친구 코드 정보, 이용 기록, IP 주소 등 접속 기록, 구매 토큰(환불 확인 때)</td><td>랭킹 서버 운영 · 환불 확인 · 이용 통계</td><td>랭킹 화면이나 코드 창을 열거나 기록을 보낼 때 · 앱을 켤 때 · 앱을 쓰는 동안(이용 기록) 네트워크로 전송</td><td>6항과 같음(랭킹 서버는 구매 토큰을 저장하지 않음)</td></tr>
   <tr><td>Supabase Inc.<br><a href="https://supabase.com/privacy">연락 · 방침</a></td><td>미국 회사 · 서버는 대한민국(서울)</td><td>1항의 랭킹 · 친구 코드 정보, 이용 기록, 환불 · 취소된 구매 토큰의 해시</td><td>랭킹 · 친구 코드 정보와 이용 기록 저장 · 환불 확인</td><td>랭킹 서버가 네트워크로 저장</td><td>6항과 같음</td></tr>
